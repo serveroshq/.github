@@ -20,7 +20,12 @@
 </p>
 
 <p align="center">
-  <a href="https://serveros.com"><img alt="The ServerOS dashboard: machines, services, uptime and average CPU, what needs a look, the busiest machines, security and backups" src="./dashboard.png" width="900"></a>
+  <a href="https://serveros.com">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="./dashboard-light.png">
+      <img alt="The ServerOS dashboard: machines, services, uptime and average CPU, what needs attention, and each machine's load, services, updates and backups" src="./dashboard.png" width="900">
+    </picture>
+  </a>
 </p>
 
 ## One panel for every server, yours or ours
